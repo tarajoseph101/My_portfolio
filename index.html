@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hello, Welcome</title>
+  <!-- Retro Pixel Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+    <nav>
+      <h1>Hello, Welcome!</h1>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#hobbies">Hobbies</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="hidden">
+    <h2>About Me</h2>
+    <p>Hi! I'm Tara, currently studying Artifical Intelligence and Data Science at Rajagiri School of Engineering and Technology.</p>
+    <p>I enjoy exploring creative projects and always picking up a little of everything along the way.</p>
+    <p>Im always open to working on new things so feel free to contact me anytime!</p>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="hidden">
+    <h2>Skills</h2>
+    <div class="skill-box">
+      <h3>Technical Skills</h3>
+      <ul>
+        <li>Python</li>
+        <li>C</li>
+      </ul>
+    </div>
+    <div class="skill-box">
+      <h3>Soft Skills</h3>
+      <ul>
+        <li>Teamwork</li>
+        <li>Communication</li>
+        <li>Problem-Solving</li>
+        <li>Adaptability</li>
+        <li>Empathy</li>
+      </ul>
+    </div>
+  </section>
+
+ <!-- Projects Section -->
+  <section id="projects" class="hidden">
+    <h2>Projects</h2>
+    <div class="skill-box">
+      <p>🚧 Projects coming soon... Stay tuned! 🚀</p>
+    </div>
+  </section>
+
+  <!-- Hobbies Section -->
+  <section id="hobbies" class="hidden">
+    <h2>Hobbies</h2>
+    <div class="skill-box">
+      <p>I’m into a little bit of everything —</p>
+      <ul>
+        <li>Watching movies </li>
+        <li>Playing games </li>
+        <li>Crocheting </li>
+        <li>Reading </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="hidden">
+    <h2>Contact</h2>
+    <p>Email me at: <a href="mailto:tarajoseph150@gmail.com">tarajoseph150@gmail.com</a></p>
+    <p>Call me at: <a href="tel:+918089050375">+91 80890 50375</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Tara</p>
+  </footer>
+
+  <!-- Scroll Animation Script -->
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+        }
+      });
+    }, { threshold: 0.2 });
+
+    const hiddenElements = document.querySelectorAll('.hidden');
+    hiddenElements.forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
+
